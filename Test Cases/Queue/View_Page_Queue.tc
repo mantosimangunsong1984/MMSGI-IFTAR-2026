@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>View_Page_Queue</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ec7fdf68-d8b3-4ad0-bbc4-7134c9fb5c77</testCaseGuid>
+</TestCaseEntity>

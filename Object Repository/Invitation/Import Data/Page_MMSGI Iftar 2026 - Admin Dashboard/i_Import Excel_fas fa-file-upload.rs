@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Import Excel_fas fa-file-upload</name>
+   <tag></tag>
+   <elementGuidId>ed0d6807-2e9d-4709-b6b9-80feeb623331</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fas.fa-file-upload</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnImportExcel']/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Import Excel&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>a187d975-2b4f-4495-a428-4ab0cf879772</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-file-upload</value>
+      <webElementGuid>52a5b5cb-2859-4a55-a796-ef65e0ce61da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnImportExcel&quot;)/i[@class=&quot;fas fa-file-upload&quot;]</value>
+      <webElementGuid>513c6f2f-2ebe-4df7-b1b3-f3e8fd3296cf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='btnImportExcel']/i</value>
+      <webElementGuid>3652d5d4-477f-4553-9d90-af026c1a9ade</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[4]/i</value>
+      <webElementGuid>e3c70628-d928-4883-b853-35b44c484001</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

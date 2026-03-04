@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Download_Queue_log</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>262b3338-eaf2-4417-b216-c4cb9b70b6a7</testCaseGuid>
+</TestCaseEntity>

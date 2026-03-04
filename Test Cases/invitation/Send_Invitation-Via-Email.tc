@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Send_Invitation-Via-Email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>870d82f2-1fcb-4deb-826e-d3559d51bb67</testCaseGuid>
+</TestCaseEntity>
